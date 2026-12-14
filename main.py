@@ -3,7 +3,7 @@
 LINE = (
     "Honestly, it was a two-hour job: I spent three days avoiding "
     "it, then did it in a panic at 4 p.m. — "
-    "which was two hours too late to look planned."
+    "two hours too late to look planned."
 )
 
 
