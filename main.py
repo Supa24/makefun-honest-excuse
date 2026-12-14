@@ -1,8 +1,8 @@
-"""The Honest Excuse: one line for the boss, too honest to be safe."""
+"""The Honest Excuse: a two-hour job, three days of avoidance."""
 
 LINE = (
-    "Honestly, the work took two hours — I just spent three days "
-    "avoiding starting it, then panicked productively at 4 p.m., "
+    "Honestly, it was a two-hour job: I spent three days avoiding "
+    "it, then did it in a panic at 4 p.m. — "
     "which was two hours too late to look planned."
 )
 
